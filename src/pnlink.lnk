@@ -1,0 +1,10 @@
+# wlink directives for PNLINK.EXE (tools/build.sh runs wlink in build/obj). No C library: start.obj starts the
+# task, and windows.lib (the system's import library) names the Windows functions it calls.
+system windows
+name pnlink.exe
+file start.obj, pnlink.obj, wire.obj
+option quiet
+option nodefaultlibs
+option stack=8k, heapsize=2k
+option description 'ParlorNet Link'
+option resource=pnlink.res

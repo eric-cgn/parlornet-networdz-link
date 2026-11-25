@@ -1,0 +1,45 @@
+/* pnlink.rc: ParlorNet Link's window, About box, icon and version. */
+#include <windows.h>
+#include <ver.h>
+#include "pnlink.h"
+#include "version.h"
+
+PNLINK ICON pnlink.ico
+
+PNLINK DIALOG 24, 24, 200, 112
+STYLE WS_OVERLAPPED | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "ParlorNet Link"
+CLASS "PNLink"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "&Parlor:", -1, 6, 8, 28, 8
+    EDITTEXT        IDC_HOST, 36, 6, 98, 12, ES_AUTOHSCROLL | WS_TABSTOP
+    LTEXT           "P&ort:", -1, 142, 8, 18, 8
+    EDITTEXT        IDC_PORT, 162, 6, 32, 12, WS_TABSTOP
+    LTEXT           "&Networdz port:", -1, 6, 24, 54, 8
+    EDITTEXT        IDC_NWPORT, 62, 22, 32, 12, WS_TABSTOP
+    LTEXT           "on this PC", -1, 98, 24, 60, 8
+    GROUPBOX        "Status", -1, 4, 38, 192, 50
+    LTEXT           "", IDC_STATUS1, 10, 49, 180, 18
+    LTEXT           "", IDC_STATUS2, 10, 68, 180, 18
+    DEFPUSHBUTTON   "&Connect", IDC_CONNECT, 4, 93, 60, 14, WS_TABSTOP
+    PUSHBUTTON      "&Disconnect", IDC_DISCONNECT, 70, 93, 60, 14, WS_TABSTOP | WS_DISABLED
+    PUSHBUTTON      "&About...", IDC_ABOUT, 136, 93, 60, 14, WS_TABSTOP
+END
+
+ABOUT DIALOG 36, 30, 200, 136
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About ParlorNet Link"
+FONT 8, "MS Sans Serif"
+BEGIN
+    ICON            "PNLINK", -1, 8, 8, 18, 20
+    LTEXT           "ParlorNet Link", -1, 36, 8, 156, 8
+    LTEXT           "", IDC_VERSION, 36, 18, 156, 8
+    LTEXT           "Connects Networdz 2.0 to a ParlorNet parlor, where it plays Grid Words with players everywhere.", -1, 36, 30, 156, 26
+    LTEXT           "Copyright 2026 the ParlorNet authors. MIT License.", -1, 36, 58, 156, 18
+    LTEXT           "Networdz is by Lance Frohman. ParlorNet is not affiliated with its author.", -1, 36, 78, 156, 18
+    LTEXT           "Its source is at github.com/eric-cgn/parlornet-networdz-link.", -1, 36, 98, 156, 18
+    DEFPUSHBUTTON   "OK", IDOK, 80, 118, 40, 14
+END
+
+#include "verinfo.rc"
