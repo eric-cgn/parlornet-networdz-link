@@ -112,6 +112,8 @@ What has not been tested: any real copy of Windows 3.1, Windows for Workgroups, 
 
 ParlorNet Link is ParlorNet's own code, under the MIT license; see [LICENSE](LICENSE). The release README carries the same text.
 
+The MIT License covers ParlorNet Link's code. It doesn't cover the name ParlorNet Link, its icons or its branding, and OneInAMillion Software keeps all rights to those. If you fork ParlorNet Link, give it a new name and icon. You can (and are encouraged to) say it's based on ParlorNet Link.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
