@@ -39,11 +39,11 @@ BEGIN
     BEGIN
         BLOCK "040904E4"
         BEGIN
-            VALUE "CompanyName", "the ParlorNet authors"
+            VALUE "CompanyName", "OneInAMillion Software"
             VALUE "FileDescription", "ParlorNet Link: Networdz to a ParlorNet parlor"
             VALUE "FileVersion", "$VERSION"
             VALUE "InternalName", "PNLINK"
-            VALUE "LegalCopyright", "Copyright 2026 the ParlorNet authors. MIT License."
+            VALUE "LegalCopyright", "Copyright 2026 OneInAMillion Software. MIT License."
             VALUE "OriginalFilename", "PNLINK.EXE"
             VALUE "ProductName", "ParlorNet Link"
             VALUE "ProductVersion", "$VERSION"
