@@ -65,7 +65,7 @@ The release files are on this repository's GitHub Releases, with their SHA-256 a
 
 ## Building
 
-You need Docker and Python 3. The program is built with Open Watcom C 2.0 (the [open-watcom-v2](https://github.com/open-watcom/open-watcom-v2) project's 2026-11-01 build): its 16-bit compiler `wcc`, assembler `wasm`, resource compiler `wrc` and linker `wlink`, with its Windows 3.x headers and import library. `tools/toolchain/Dockerfile` makes the toolchain image from that build's `ow-snapshot.tar.xz`, pinned by its SHA-256, on Alpine 3.20 pinned by digest. From the top of the repository:
+You need Docker and Python 3. The program is built with Open Watcom C 2.0 (the [open-watcom-v2](https://github.com/open-watcom/open-watcom-v2) project's 2026-11-01 build): its 16-bit compiler `wcc`, assembler `wasm`, resource compiler `wrc` and linker `wlink`, with its Windows 3.x headers and import library. `tools/toolchain/Dockerfile` makes the toolchain image from that build's `ow-snapshot.tar.xz`, pinned by its SHA-256, on Alpine 3.25 pinned by digest. From the top of the repository:
 
 ```sh
 tools/build.sh
